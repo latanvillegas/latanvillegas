@@ -29,7 +29,7 @@
   <style>
     .glint {
       opacity: 0;
-      animation: sweep 6s cubic-bezier(.3,0,.7,1) infinite;
+      animation: sweep 6s cubic-bezier(.3,0,.7,1) 1;
     }
     @keyframes sweep {
       0%,64% { opacity:0; transform:translateX(0px); }

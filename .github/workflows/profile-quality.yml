@@ -9,13 +9,9 @@ on:
       - scripts/**
       - tests/**
       - .github/workflows/profile-quality.yml
+      - .gitignore
+      - PROFILE-MAINTENANCE.md
   pull_request:
-    paths:
-      - README.md
-      - assets/**
-      - scripts/**
-      - tests/**
-      - .github/workflows/profile-quality.yml
   workflow_dispatch:
 
 permissions:
